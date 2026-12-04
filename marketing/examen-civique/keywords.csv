@@ -1,0 +1,14 @@
+keyword,intent,priority,usage,note
+examen civique,high,high,ASO and landing page,Core subject
+préparation examen civique,high,high,ASO and landing page,Explicit preparation intent
+quiz examen civique,high,high,ASO and landing page,Matches app format
+questions examen civique,high,high,ASO and landing page,Matches app format
+application examen civique,high,high,ASO and landing page,App intent
+examen civique France,high,high,ASO and landing page,Geography
+révision examen civique,high,high,ASO and landing page,Learning intent
+valeurs de la République,medium,medium,Content SEO,Broad educational query
+institutions françaises,medium,medium,Content SEO,Broad educational query
+quiz citoyenneté française,medium,medium,ASO and landing page,Related topic
+examen civique 2027,medium,low,Test in editorial copy only,Year may age quickly
+QCM naturalisation française,medium,low,Research only,Avoid implying official exam questions
+examen civique carte de résident,medium,low,Research only,Check relevance of app content

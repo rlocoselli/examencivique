@@ -1,0 +1,16 @@
+{
+  "campaign_name": "AUDELA | Examen Civique France | Acquisition 2027",
+  "campaign_type": "APP_ANDROID",
+  "goal": "INSTALLS",
+  "app_package": "fr.audeladedonnees.examen.civique",
+  "country": "FR",
+  "language": "fr",
+  "daily_average_budget_eur": 5,
+  "planned_duration_days": 10,
+  "absolute_spend_limit_eur": 50,
+  "status": "NOT_CREATED_DO_NOT_ACTIVATE",
+  "reason": "A 5 EUR average daily App campaign budget does not guarantee a 50 EUR absolute total. Google campaign total budgets do not list App campaigns as supported. No authenticated Google Ads session was available.",
+  "activation_gate": ["Confirm account-level tracking for Google Play installs", "Obtain a verifiable campaign total cap of 50 EUR, or keep campaign paused", "Upload videos to a controlled YouTube account as unlisted", "Set exact start and end dates in the account", "Review final assets and policy compliance"],
+  "asset_paths": {"images": "images/", "videos": "videos/", "copy": "ad-copy.json"},
+  "targeting_note": "France and French only. No targeting or audience list based on nationality, ethnicity, or immigration status. App campaigns do not accept manual keyword targeting."
+}

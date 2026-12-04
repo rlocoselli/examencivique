@@ -1,0 +1,5 @@
+file '/tmp/examencivique-marketing/marketing/examen-civique/editable-sources/quiz-15s-vertical-0.mp4'
+file '/tmp/examencivique-marketing/marketing/examen-civique/editable-sources/quiz-15s-vertical-1.mp4'
+file '/tmp/examencivique-marketing/marketing/examen-civique/editable-sources/quiz-15s-vertical-2.mp4'
+file '/tmp/examencivique-marketing/marketing/examen-civique/editable-sources/quiz-15s-vertical-3.mp4'
+file '/tmp/examencivique-marketing/marketing/examen-civique/editable-sources/quiz-15s-vertical-4.mp4'
