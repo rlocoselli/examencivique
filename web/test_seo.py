@@ -12,7 +12,7 @@ class SeoTests(unittest.TestCase):
         self.client = app.test_client()
 
     def test_indexable_pages_have_unique_metadata_and_canonicals(self):
-        paths = ['/', '/guide', '/hymne', '/francais', '/centres',
+        paths = ['/', '/guide', '/dates-et-chiffres', '/hymne', '/francais', '/centres',
                  '/parcours/csp', '/parcours/resident', '/parcours/naturalisation',
                  '/sujets/politique', '/sujets/geographie', '/sujets/histoire']
         descriptions = []
@@ -38,7 +38,7 @@ class SeoTests(unittest.TestCase):
         self.assertEqual(response.mimetype, 'application/xml')
         root = ElementTree.fromstring(response.data)
         urls = {element.text for element in root.iter() if element.tag.endswith('loc')}
-        self.assertEqual(len(urls), 11)
+        self.assertEqual(len(urls), 12)
         self.assertIn(SITE_ORIGIN + '/', urls)
         self.assertFalse(any('/quiz/' in url or '?' in url for url in urls))
         self.assertIn(f'Sitemap: {SITE_ORIGIN}/sitemap.xml', self.client.get('/robots.txt').text)

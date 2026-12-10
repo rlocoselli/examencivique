@@ -31,7 +31,7 @@ def robots():
 
 @app.route("/sitemap.xml")
 def sitemap():
-    paths = [url_for("home"), url_for("guide"), url_for("hymn"),
+    paths = [url_for("home"), url_for("guide"), url_for("dates_chiffres"), url_for("hymn"),
              url_for("french"), url_for("centers")]
     paths += [url_for("track", slug=slug) for slug in TRACKS]
     paths += [url_for("subject", slug=slug)
@@ -173,6 +173,11 @@ def french():
 @app.route("/guide")
 def guide():
     return render_template("guide.html")
+
+
+@app.route("/dates-et-chiffres")
+def dates_chiffres():
+    return render_template("dates_chiffres.html")
 
 
 @app.route("/hymne")

@@ -22,7 +22,7 @@ class StudyGuideTests(unittest.TestCase):
             self.assertIn(row['mode'], ('resident', 'naturalisation'))
 
     def test_guide_hymn_and_exam_pages(self):
-        for path in ('/guide', '/hymne', '/quiz/resident?mode=exam',
+        for path in ('/guide', '/dates-et-chiffres', '/hymne', '/quiz/resident?mode=exam',
                      '/quiz/naturalisation?mode=exam', '/static/audio/marseillaise_piano.ogg'):
             response = self.client.get(path)
             self.assertEqual(response.status_code, 200)
